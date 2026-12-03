@@ -1,6 +1,7 @@
 class Solution {
     public int[] nextGreaterElement(int[] nums1, int[] nums2) {
-        int[] res = new int[nums1.length];
+        //brute force
+        /*int[] res = new int[nums1.length];
         Arrays.fill(res,-1);
         boolean f = false;
 
@@ -16,6 +17,26 @@ class Solution {
             }
             f=false;
         }
-        return res;
+        return res;*/
+
+        //monotomic stack + map
+        Stack<Integer> s = new Stack<>();
+        Map<Integer, Integer> map = new HashMap<>();
+        for(int x:nums2) {
+            while(!s.isEmpty() && s.peek() < x) {
+                map.put(s.pop(), x);
+            }
+            s.push(x);
+        }
+
+        while(!s.isEmpty()) {
+            map.put(s.pop(), -1);
+        }
+
+        int[] res = new int[nums1.length];
+        for(int i=0;i<nums1.length; i++) {
+            res[i]=map.get(nums1[i]);
+        }
+        return res;                                                                                                                                                                                       
     }
 }
