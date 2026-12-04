@@ -117,6 +117,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0752-open-the-lock](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0752-open-the-lock/) | Medium |
 | [0773-sliding-puzzle](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Hard/0773-sliding-puzzle/) | Hard |
 | [0835-image-overlap](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0835-image-overlap/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0994-rotting-oranges](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0994-rotting-oranges/) | Medium |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -145,6 +146,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0509-fibonacci-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 | [0740-delete-and-earn](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0740-delete-and-earn/) | Medium |
 | [0773-sliding-puzzle](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Hard/0773-sliding-puzzle/) | Hard |
+| [0931-minimum-falling-path-sum](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/1143-longest-common-subsequence/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -218,6 +220,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0733-flood-fill](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [0773-sliding-puzzle](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Hard/0773-sliding-puzzle/) | Hard |
 | [0835-image-overlap](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0835-image-overlap/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0994-rotting-oranges](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0994-rotting-oranges/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
