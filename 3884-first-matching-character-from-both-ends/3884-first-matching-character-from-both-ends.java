@@ -6,9 +6,6 @@ class Solution {
                 return i;
             }
         }
-        if(n % 2 !=0) {
-            return n/2;
-        }
         return -1;
     }
 }
