@@ -237,6 +237,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0404-sum-of-left-leaves](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0404-sum-of-left-leaves/) | Easy |
 | [0463-island-perimeter](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0547-number-of-provinces](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
+| [0637-average-of-levels-in-binary-tree](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0684-redundant-connection](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [0752-open-the-lock](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0752-open-the-lock/) | Medium |
@@ -291,6 +292,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0404-sum-of-left-leaves](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0404-sum-of-left-leaves/) | Easy |
 | [0463-island-perimeter](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0547-number-of-provinces](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
+| [0637-average-of-levels-in-binary-tree](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0684-redundant-connection](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -314,6 +316,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0199-binary-tree-right-side-view](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0404-sum-of-left-leaves/) | Easy |
+| [0637-average-of-levels-in-binary-tree](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -332,6 +335,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0199-binary-tree-right-side-view](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0404-sum-of-left-leaves/) | Easy |
+| [0637-average-of-levels-in-binary-tree](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
