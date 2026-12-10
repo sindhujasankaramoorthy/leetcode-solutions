@@ -80,6 +80,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0131-palindrome-partitioning](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0139-word-break](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0409-longest-palindrome](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0409-longest-palindrome/) | Easy |
+| [0433-minimum-genetic-mutation](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0752-open-the-lock](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0752-open-the-lock/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1021-remove-outermost-parentheses/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/1143-longest-common-subsequence/) | Medium |
@@ -206,6 +207,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0141-linked-list-cycle](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0141-linked-list-cycle/) | Easy |
 | [0202-happy-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0202-happy-number/) | Easy |
 | [0409-longest-palindrome](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0409-longest-palindrome/) | Easy |
+| [0433-minimum-genetic-mutation](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0496-next-greater-element-i](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0740-delete-and-earn](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0740-delete-and-earn/) | Medium |
 | [0752-open-the-lock](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0752-open-the-lock/) | Medium |
@@ -242,6 +244,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0226-invert-binary-tree](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0365-water-and-jug-problem](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0365-water-and-jug-problem/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0404-sum-of-left-leaves/) | Easy |
+| [0433-minimum-genetic-mutation](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0463-island-perimeter](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0547-number-of-provinces](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
@@ -372,6 +375,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0127-word-ladder](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Hard/0127-word-ladder/) | Hard |
+| [0433-minimum-genetic-mutation](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0752-open-the-lock](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0752-open-the-lock/) | Medium |
 | [0773-sliding-puzzle](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Hard/0773-sliding-puzzle/) | Hard |
 ## Heuristic Search
