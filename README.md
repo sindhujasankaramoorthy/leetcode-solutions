@@ -69,6 +69,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0078-subsets](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 | [0089-gray-code](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0089-gray-code/) | Medium |
 | [0190-reverse-bits](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0190-reverse-bits/) | Easy |
+| [0287-find-the-duplicate-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0393-utf-8-validation](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0393-utf-8-validation/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -123,6 +124,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0200-number-of-islands](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0209-minimum-size-subarray-sum/) | Medium |
 | [0213-house-robber-ii](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0213-house-robber-ii/) | Medium |
+| [0287-find-the-duplicate-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0300-longest-increasing-subsequence/) | Medium |
 | [0393-utf-8-validation](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0393-utf-8-validation/) | Medium |
 | [0463-island-perimeter](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0463-island-perimeter/) | Easy |
@@ -285,6 +287,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0005-longest-palindromic-substring](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0141-linked-list-cycle](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0141-linked-list-cycle/) | Easy |
 | [0202-happy-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0202-happy-number/) | Easy |
+| [0287-find-the-duplicate-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1346-check-if-n-and-its-double-exist/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Floyd's Cycle Finding Algorithm
@@ -292,6 +295,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0141-linked-list-cycle/) | Easy |
 | [0202-happy-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0202-happy-number/) | Easy |
+| [0287-find-the-duplicate-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -439,6 +443,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0209-minimum-size-subarray-sum/) | Medium |
+| [0287-find-the-duplicate-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0300-longest-increasing-subsequence/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1346-check-if-n-and-its-double-exist/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -506,4 +511,8 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+## Pigeonhole Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0287-find-the-duplicate-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 <!---LeetCode Topics End-->
