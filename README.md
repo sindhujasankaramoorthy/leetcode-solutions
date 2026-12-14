@@ -145,6 +145,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [1020-number-of-enclaves](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1020-number-of-enclaves/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1346-check-if-n-and-its-double-exist/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
@@ -179,6 +180,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0931-minimum-falling-path-sum](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/1143-longest-common-subsequence/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -276,6 +278,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0931-minimum-falling-path-sum](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0994-rotting-oranges](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1020-number-of-enclaves/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
