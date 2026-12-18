@@ -155,6 +155,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Algorithm X
@@ -183,6 +184,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [1143-longest-common-subsequence](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/1143-longest-common-subsequence/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -470,6 +472,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0209-minimum-size-subarray-sum](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0209-minimum-size-subarray-sum/) | Medium |
 | [2256-minimum-average-difference](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -531,4 +534,8 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
