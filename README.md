@@ -88,6 +88,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [1143-longest-common-subsequence](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/1143-longest-common-subsequence/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
@@ -145,6 +146,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [1020-number-of-enclaves](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1020-number-of-enclaves/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1346-check-if-n-and-its-double-exist/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -301,6 +303,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0202-happy-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0202-happy-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1346-check-if-n-and-its-double-exist/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
