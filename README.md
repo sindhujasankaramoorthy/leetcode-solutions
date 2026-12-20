@@ -149,6 +149,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -440,6 +441,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0735-asteroid-collision](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -506,6 +508,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0496-next-greater-element-i/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
