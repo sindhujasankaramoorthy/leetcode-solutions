@@ -54,6 +54,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0365-water-and-jug-problem](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0365-water-and-jug-problem/) | Medium |
 | [0486-predict-the-winner](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -73,6 +74,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0190-reverse-bits](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0190-reverse-bits/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0393-utf-8-validation](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0393-utf-8-validation/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -271,6 +273,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0515-find-largest-value-in-each-tree-row](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0547-number-of-provinces](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [0752-open-the-lock](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0752-open-the-lock/) | Medium |
@@ -341,6 +344,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0515-find-largest-value-in-each-tree-row](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0547-number-of-provinces](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [0733-flood-fill](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [0841-keys-and-rooms](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0841-keys-and-rooms/) | Medium |
