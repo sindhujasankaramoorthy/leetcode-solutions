@@ -172,6 +172,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -498,6 +499,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [2256-minimum-average-difference](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
