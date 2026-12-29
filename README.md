@@ -76,6 +76,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0287-find-the-duplicate-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0393-utf-8-validation](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0393-utf-8-validation/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -169,6 +170,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
@@ -202,6 +204,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -423,6 +426,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0841-keys-and-rooms](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Bidirectional Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -526,6 +530,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0210-course-schedule-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -575,4 +580,8 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
