@@ -157,6 +157,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0994-rotting-oranges](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0994-rotting-oranges/) | Medium |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
 | [1020-number-of-enclaves](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1020-number-of-enclaves/) | Medium |
+| [1089-duplicate-zeros](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1089-duplicate-zeros/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -328,6 +329,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0202-happy-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0202-happy-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [1089-duplicate-zeros](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1089-duplicate-zeros/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
