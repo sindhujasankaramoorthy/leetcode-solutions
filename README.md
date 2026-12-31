@@ -606,4 +606,8 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0183-customers-who-never-order](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0183-customers-who-never-order/) | Easy |
 <!---LeetCode Topics End-->
