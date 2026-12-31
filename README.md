@@ -86,6 +86,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0127-word-ladder](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Hard/0127-word-ladder/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0139-word-break](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0139-word-break/) | Medium |
+| [0205-isomorphic-strings](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0409-longest-palindrome](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0409-longest-palindrome/) | Easy |
 | [0433-minimum-genetic-mutation](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0434-number-of-segments-in-a-string](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0434-number-of-segments-in-a-string/) | Easy |
@@ -246,6 +247,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0139-word-break](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0141-linked-list-cycle](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0141-linked-list-cycle/) | Easy |
 | [0202-happy-number](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/0202-happy-number/) | Easy |
+| [0205-isomorphic-strings](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0409-longest-palindrome](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0409-longest-palindrome/) | Easy |
 | [0433-minimum-genetic-mutation](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
