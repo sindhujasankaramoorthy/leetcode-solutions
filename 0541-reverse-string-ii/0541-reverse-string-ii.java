@@ -1,25 +1,20 @@
 class Solution {
     public String reverseStr(String s, int k) {
+        char[] ch = s.toCharArray();
 
-        int step = k * 2;
-        char[] arr = s.toCharArray();
+        for(int i = 0; i < s.length(); i+= k*2) {
+            int st = i, end = Math.min(s.length()-1, i + k -1);
 
-        for(int i = 0; i < arr.length; i += step){
+            while(st < end) {
+                char temp = ch[st];
+                ch[st] = ch[end];
+                ch[end] = temp;
 
-            int start = i;
-            int end = Math.min(i + k - 1, arr.length - 1);
-
-            while(start < end){
-
-                char temp = arr[start];
-                arr[start] = arr[end];
-                arr[end] = temp;
-
-                start++;
+                st++;
                 end--;
             }
         }
 
-        return new String(arr);
+        return new String(ch);
     }
 }
