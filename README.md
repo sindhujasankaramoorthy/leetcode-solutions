@@ -171,6 +171,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [2295-replace-elements-in-an-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
+| [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3194-minimum-average-of-smallest-and-largest-elements/) | Easy |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
@@ -332,6 +333,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [1089-duplicate-zeros](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1089-duplicate-zeros/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3194-minimum-average-of-smallest-and-largest-elements/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
@@ -501,6 +503,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [1202-smallest-string-with-swaps](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1346-check-if-n-and-its-double-exist/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
+| [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3194-minimum-average-of-smallest-and-largest-elements/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
