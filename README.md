@@ -88,6 +88,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0139-word-break](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0139-word-break/) | Medium |
 | [0409-longest-palindrome](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0409-longest-palindrome/) | Easy |
 | [0433-minimum-genetic-mutation](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
+| [0434-number-of-segments-in-a-string](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0434-number-of-segments-in-a-string/) | Easy |
 | [0541-reverse-string-ii](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0541-reverse-string-ii/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
