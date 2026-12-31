@@ -431,6 +431,7 @@ This isn't a dump of random solutions — it's a **daily log of deliberate pract
 | [0547-number-of-provinces](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Medium/0684-redundant-connection/) | Medium |
 | [0841-keys-and-rooms](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/0841-keys-and-rooms/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/LeetCode/Easy/1971-find-if-path-exists-in-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sindhujasankaramoorthy/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
