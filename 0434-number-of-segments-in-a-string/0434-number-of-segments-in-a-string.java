@@ -1,11 +1,12 @@
 class Solution {
     public int countSegments(String s) {
-        s = s.trim();
+        int c = 0;
 
-        if(s.isEmpty()) return 0;
-
-        String[] arr = s.split("\\s+");
-
-        return arr.length;
+        for(int i = 0; i < s.length(); i++) {
+            if(s.charAt(i) != ' ' && (i == 0 || s.charAt(i-1) == ' ' )) {
+                c++;
+            }
+        }
+        return c;
     }
 }
